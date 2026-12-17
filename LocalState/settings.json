@@ -42,7 +42,7 @@
     "experimental.scrollToChangeOpacity": false,
     "firstWindowPreference": "defaultProfile",
     "initialPosition": ",",
-    "initialRows": 60,
+    "initialRows": 40,
     "keybindings":
     [
         {
