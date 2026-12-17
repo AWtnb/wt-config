@@ -6,15 +6,6 @@
         {
             "command":
             {
-                "action": "splitPane",
-                "commandline": "xefm",
-                "split": "right"
-            },
-            "id": "User.splitXefm"
-        },
-        {
-            "command":
-            {
                 "action": "newTab",
                 "commandline": "xefm"
             },
@@ -27,6 +18,20 @@
                 "split": "right"
             },
             "id": "Terminal.SplitPaneRight"
+        },
+        {
+            "command":
+            {
+                "action": "newTab"
+            },
+            "id": "Terminal.NewTabDefault"
+        },
+        {
+            "command":
+            {
+                "action": "closeTab"
+            },
+            "id": "Terminal.CloseTabCurrent"
         }
     ],
     "centerOnLaunch": true,
@@ -41,8 +46,8 @@
     "keybindings":
     [
         {
-            "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+c"
+            "id": "Terminal.NewTabDefault",
+            "keys": "ctrl+t"
         },
         {
             "id": "Terminal.PasteFromClipboard",
@@ -50,19 +55,35 @@
         },
         {
             "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+shift+c"
+            "keys": "ctrl+c"
         },
         {
-            "id": "Terminal.PasteFromClipboard",
-            "keys": "ctrl+v"
+            "id": null,
+            "keys": "ctrl+shift+d"
         },
         {
             "id": "Terminal.ToggleMarkMode",
             "keys": "alt+m"
         },
         {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "User.tabXefm",
+            "keys": "alt+shift+f"
+        },
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+shift+c"
+        },
+        {
             "id": "Terminal.SplitPaneRight",
             "keys": "alt+shift+5"
+        },
+        {
+            "id": "Terminal.CloseTabCurrent",
+            "keys": "ctrl+w"
         }
     ],
     "newTabMenu":
@@ -112,5 +133,6 @@
     },
     "schemes": [],
     "tabSwitcherMode": "disabled",
-    "themes": []
+    "themes": [],
+    "useAcrylicInTabRow": true
 }
