@@ -7,7 +7,7 @@
             "command":
             {
                 "action": "newTab",
-                "commandline": "xefm"
+                "profile": "xefm"
             },
             "id": "User.tabXefm"
         },
@@ -73,11 +73,11 @@
             "keys": "ctrl+t"
         },
         {
-            "id": null,
+            "id": "Terminal.PasteFromClipboard",
             "keys": "ctrl+shift+v"
         },
         {
-            "id": "Terminal.CopyToClipboard",
+            "id": null,
             "keys": "ctrl+c"
         },
         {
@@ -89,7 +89,7 @@
             "keys": "alt+m"
         },
         {
-            "id": "Terminal.PasteFromClipboard",
+            "id": null,
             "keys": "ctrl+v"
         },
         {
