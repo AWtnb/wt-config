@@ -73,32 +73,28 @@
             "keys": "ctrl+t"
         },
         {
-            "id": "Terminal.PasteFromClipboard",
+            "id": null,
             "keys": "ctrl+shift+v"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+c"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+shift+d"
-        },
-        {
-            "id": "Terminal.ToggleMarkMode",
-            "keys": "alt+m"
         },
         {
             "id": null,
             "keys": "ctrl+v"
         },
         {
-            "id": "User.tabXefm",
-            "keys": "alt+shift+f"
+            "id": null,
+            "keys": "ctrl+c"
         },
         {
             "id": "Terminal.CopyToClipboard",
             "keys": "ctrl+shift+c"
+        },
+        {
+            "id": "Terminal.ToggleMarkMode",
+            "keys": "alt+m"
+        },
+        {
+            "id": "User.tabXefm",
+            "keys": "alt+shift+f"
         },
         {
             "id": "Terminal.SplitPaneRightXefm",
