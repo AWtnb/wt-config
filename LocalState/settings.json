@@ -32,6 +32,22 @@
                 "action": "closeTab"
             },
             "id": "Terminal.CloseTabCurrent"
+        },
+        {
+            "command": 
+            {
+                "action": "scrollToMark",
+                "direction": "previous"
+            },
+            "id": "User.scrollToMark.prev"
+        },
+        {
+            "command": 
+            {
+                "action": "scrollToMark",
+                "direction": "next"
+            },
+            "id": "User.scrollToMark.next"
         }
     ],
     "centerOnLaunch": true,
@@ -90,6 +106,14 @@
         {
             "id": "Terminal.CloseTabCurrent",
             "keys": "ctrl+w"
+        },
+        {
+            "id": "User.scrollToMark.prev",
+            "keys": "ctrl+pgup"
+        },
+        {
+            "id": "User.scrollToMark.next",
+            "keys": "ctrl+pgdn"
         }
     ],
     "launchMode": "maximized",
@@ -107,6 +131,10 @@
             "font":
             {
                 "face": "HackGen Console"
+            },
+            "unfocusedAppearance":
+            {
+                "background": "#333333"
             }
         },
         "list":
@@ -116,6 +144,8 @@
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "hidden": false,
                 "name": "cmd.exe",
+                "rightClickContextMenu": true,
+                "showMarksOnScrollbar": true,
                 "startingDirectory": "%USERPROFILE%/Desktop"
             },
             {
@@ -124,6 +154,7 @@
                 "hidden": false,
                 "icon": "ms-appx:///ProfileIcons/pwsh.png",
                 "name": "PowerShell",
+                "showMarksOnScrollbar": true,
                 "source": "Windows.Terminal.PowershellCore",
                 "startingDirectory": "%USERPROFILE%/Desktop"
             }
