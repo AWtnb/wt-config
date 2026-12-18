@@ -15,9 +15,10 @@
             "command":
             {
                 "action": "splitPane",
-                "split": "right"
+                "split": "right",
+                "profile": "xefm"
             },
-            "id": "Terminal.SplitPaneRight"
+            "id": "Terminal.SplitPaneRightXefm"
         },
         {
             "command":
@@ -100,7 +101,7 @@
             "keys": "ctrl+shift+c"
         },
         {
-            "id": "Terminal.SplitPaneRight",
+            "id": "Terminal.SplitPaneRightXefm",
             "keys": "alt+shift+5"
         },
         {
@@ -157,11 +158,17 @@
                 "showMarksOnScrollbar": true,
                 "source": "Windows.Terminal.PowershellCore",
                 "startingDirectory": "%USERPROFILE%/Desktop"
+            },
+            {
+                "guid": "{b1c2d3e4-0000-4000-8000-000000000001}",
+                "name": "xefm",
+                "commandline": "xefm.exe",
+                "hidden": false
             }
         ]
     },
     "schemes": [],
-    "startupActions": "new-tab -p \"PowerShell\" ; new-tab xefm.exe",
+    "startupActions": "new-tab -p \"PowerShell\" ; new-tab \"xefm\"",
     "tabSwitcherMode": "disabled",
     "themes": [],
     "useAcrylicInTabRow": true
