@@ -15,8 +15,8 @@
             "command":
             {
                 "action": "splitPane",
-                "split": "right",
-                "profile": "xefm"
+                "profile": "xefm",
+                "split": "right"
             },
             "id": "Terminal.SplitPaneRightXefm"
         },
@@ -35,7 +35,7 @@
             "id": "Terminal.CloseTabCurrent"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "scrollToMark",
                 "direction": "previous"
@@ -43,7 +43,7 @@
             "id": "User.scrollToMark.prev"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "scrollToMark",
                 "direction": "next"
@@ -78,15 +78,11 @@
         },
         {
             "id": null,
-            "keys": "ctrl+v"
-        },
-        {
-            "id": null,
             "keys": "ctrl+c"
         },
         {
-            "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+shift+c"
+            "id": null,
+            "keys": "ctrl+v"
         },
         {
             "id": "Terminal.ToggleMarkMode",
@@ -95,6 +91,10 @@
         {
             "id": "User.tabXefm",
             "keys": "alt+shift+f"
+        },
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+shift+c"
         },
         {
             "id": "Terminal.SplitPaneRightXefm",
@@ -156,10 +156,15 @@
                 "startingDirectory": "%USERPROFILE%/Desktop"
             },
             {
-                "guid": "{b1c2d3e4-0000-4000-8000-000000000001}",
-                "name": "xefm",
                 "commandline": "xefm.exe",
-                "hidden": false
+                "guid": "{b1c2d3e4-0000-4000-8000-000000000001}",
+                "hidden": false,
+                "name": "xefm"
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
             }
         ]
     },
