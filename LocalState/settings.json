@@ -15,10 +15,9 @@
             "command":
             {
                 "action": "splitPane",
-                "profile": "xefm",
                 "split": "right"
             },
-            "id": "Terminal.SplitPaneRightXefm"
+            "id": "Terminal.SplitPaneRight"
         },
         {
             "command":
@@ -97,7 +96,7 @@
             "keys": "ctrl+shift+c"
         },
         {
-            "id": "Terminal.SplitPaneRightXefm",
+            "id": "Terminal.SplitPaneRight",
             "keys": "alt+shift+5"
         },
         {
