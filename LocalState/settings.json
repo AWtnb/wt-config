@@ -72,7 +72,7 @@
             "keys": "ctrl+t"
         },
         {
-            "id": null,
+            "id": "Terminal.PasteFromClipboard",
             "keys": "ctrl+shift+v"
         },
         {
